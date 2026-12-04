@@ -1,7 +1,5 @@
-<?php
-// Formulario común de alta y edición.
-// Espera: $libro (array con los valores), $accion (archivo de destino) y $textoBoton
-?>
+<!-- Formulario común de alta y edición. -->
+<!-- Espera: $libro (array con los valores), $accion (archivo de destino) y $textoBoton -->
 <form action="<?= e($accion) ?>" method="post">
     <?php if (isset($libro['id'])): ?>
         <!-- El id viaja oculto: sin él update.php no sabría qué libro modificar -->
